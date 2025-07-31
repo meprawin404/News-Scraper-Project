@@ -12,8 +12,8 @@ ENV/
 # Scrapy
 *.log
 *.jl
-*.json
-*.csv
+.json
+.csv
 *.xml
 
 # Output files
@@ -34,3 +34,5 @@ Thumbs.db
 
 # Project specific
 new/new/spiders/__pycache__/
+
+dataforTest.json
