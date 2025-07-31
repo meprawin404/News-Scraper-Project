@@ -11,4 +11,8 @@ class NewItem(scrapy.Item):
     paragraph_2 = scrapy.Field()
     paragraph_3 = scrapy.Field()
 
-
+class Himalayan(scrapy.Item):
+    category= scrapy.Field()
+    title= scrapy.Field()
+    content= scrapy.Field()
+    url= scrapy.Field()
