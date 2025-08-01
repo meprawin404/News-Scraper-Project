@@ -91,4 +91,3 @@ class RatopatiSpider(scrapy.Spider):
             }
         )
         yield item
-
